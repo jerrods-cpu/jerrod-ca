@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 116" role="img" aria-label="How Big?">
+  <defs>
+    <g id="letters" fill-rule="evenodd" stroke="#151b39" stroke-linejoin="round" stroke-width="8.5" paint-order="stroke">
+      <g fill="#fff">
+        <path transform="translate(33 24) rotate(-8 27 33)" d="M0 1L19 0L19 22H34V0L54 2V65L34 66V41H19V66H0Z"/>
+        <path transform="translate(90 19) rotate(-3 29 33)" d="M30 0C52 0 60 13 60 34S50 68 30 68 0 55 0 34 9 0 30 0ZM30 18C23 18 21 23 21 34S23 50 30 50 39 45 39 34 37 18 30 18Z"/>
+        <path transform="translate(150 16) rotate(2 38 32)" d="M0 2L21 0L25 36L33 7H47L54 37L58 0L78 2L65 66H45L39 43L33 66H13Z"/>
+      </g>
+      <g fill="#ffda37">
+        <path transform="translate(246 16) rotate(-5 25 33)" d="M0 2Q13 -1 32 0Q55 1 55 18Q55 28 46 32Q58 35 58 48Q57 68 29 68L0 67ZM20 15V26H28Q35 26 35 20Q35 14 27 15ZM20 41V53H28Q36 53 36 47Q36 40 28 41Z"/>
+        <path transform="translate(308 17) rotate(2 10 34)" d="M0 1L21 0L20 66H0Z"/>
+        <path transform="translate(335 18) rotate(6 30 34)" d="M57 11L45 25Q39 18 31 18Q20 18 20 35Q20 52 33 52Q39 52 40 45H30V32H59V59Q50 69 31 69Q-1 69 0 34Q0 -1 32 0Q49 0 57 11Z"/>
+        <path transform="translate(396 10) rotate(12 22 33)" d="M0 14Q5 0 23 0Q46 0 46 18C46 35 30 34 30 46H13C11 29 27 28 27 21Q27 16 22 16Q16 16 14 22ZM21 51A10 10 0 1 1 20.99 51Z"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#letters" transform="translate(0 6)" stroke-width="12"/>
+  <use href="#letters"/>
+  <g stroke="#151b39" stroke-linejoin="round" stroke-width="3" fill="#ffda37">
+    <path d="M21 48L3 42 6 33ZM22 59L4 66 3 57ZM23 35L12 19 20 16Z"/>
+  </g>
+</svg>
