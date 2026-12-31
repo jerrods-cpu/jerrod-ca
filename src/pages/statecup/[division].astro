@@ -1,0 +1,132 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import schedules from "../../data/statecup-schedules.json";
+import fall from "../../data/statecup-fall-records.json";
+import mappings from "../../data/statecup-team-mappings.json";
+import { groupByDateAndBracket, teamAnnotation } from "../../lib/statecup.mjs";
+
+export function getStaticPaths() {
+  return schedules.map((schedule) => ({ params: { division: schedule.slug }, props: { schedule } }));
+}
+
+const { schedule } = Astro.props;
+const dates = groupByDateAndBracket(schedule.fixtures);
+const formatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric",
+});
+const usedNames = new Set(schedule.fixtures.flatMap((match) => [match.home, match.away]));
+const annotations = new Map([...usedNames].map((name) => [name, teamAnnotation(name, mappings, fall)]));
+const usedDivisions = new Set(Object.entries(mappings)
+  .filter(([name]) => usedNames.has(name))
+  .map(([, mapping]) => "division" in mapping ? mapping.division : undefined));
+const sourceDates = [...new Set(fall.records.filter((entry) => usedDivisions.has(entry.division))
+  .map((entry) => formatter.format(new Date(entry.asOf))))];
+---
+
+<BaseLayout
+  title={`${schedule.division} schedule | SOCAL State Cup 2027`}
+  description={`Match schedule for ${schedule.division} with unofficial SOCAL Fall League team records and placements.`}
+  noindex
+>
+  <section class="section schedule-section">
+    <div class="container">
+      <p class="eyebrow">SOCAL State Cup 2027 · Youngers</p>
+      <h1>{schedule.division} schedule</h1>
+      <div class="schedule-notes">
+        <p><strong>Records</strong> show fall league regular-season wins–draws–losses (W–D–L), as of {sourceDates.join(" and ")}.</p>
+        <p>Division placements are unofficial and use points, then goal difference. <strong>#T</strong> indicates a shared place. A placement is marked provisional when unscored fixtures could change it. Records span different fall divisions and give a rough comparison of results without adjusting for strength of schedule.</p>
+        <p class="muted">State Cup schedule exported {formatter.format(new Date(schedule.createdAt))}.</p>
+      </div>
+
+      <nav class="date-index" aria-label="Schedule dates">
+        {dates.map(([dateKey, { date }]) => (
+          <a href={`#date-${dateKey}`}>{date.replace(/, \d{4}$/, "")}</a>
+        ))}
+      </nav>
+
+      {dates.map(([dateKey, { date, brackets }]) => (
+        <section class="schedule-date" id={`date-${dateKey}`}>
+          <h2><time datetime={dateKey}>{date}</time></h2>
+          {[...brackets].map(([bracket, matches]) => (
+            <section class="bracket" data-bracket={bracket}>
+              <h3>{bracket}</h3>
+              <ul class="fixtures" role="list">
+                {matches.map((match) => (
+                  <li class="fixture" data-match={match.number}>
+                    <div class="match-meta">
+                      <span class="match-number">#{match.number}</span>
+                      <span class="kickoff">{match.time || "Time unavailable"}</span>
+                    </div>
+                    <div class="matchup">
+                      {[match.home, match.away].map((name, side) => {
+                        const annotation = annotations.get(name);
+                        return (
+                          <div class="team" data-side={side === 0 ? "home" : "away"}>
+                            <span class="side-label">{side === 0 ? "Home" : "Away"}</span>
+                            <span><strong class="team-name">{name}</strong>{annotation?.text && (
+                              <> <span class="annotation">{annotation.text}</span>{annotation.provisional && (
+                                <> <span class="provisional">provisional placement</span></>
+                              )}</>
+                            )}</span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                    <div class="match-result">
+                      <span class="side-label">Score</span>
+                      <span class="score" title={match.result === "-" ? "No score posted" : undefined}>{match.result === "-" ? "—" : match.result}</span>
+                    </div>
+                    <div class="location">{match.location || "Location unavailable"}</div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .schedule-section { padding-top: 58px; }
+  .eyebrow { margin-bottom: 8px; }
+  h1 { font-size: clamp(2rem, 5vw, 3.6rem); margin-bottom: 18px; }
+  .schedule-notes { max-width: 740px; font-size: 0.94rem; }
+  .schedule-notes p { margin-bottom: 8px; }
+  .date-index { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .date-index a { border: 1px solid var(--border); border-radius: 6px; font-size: 0.83rem; padding: 5px 10px; }
+  .schedule-date { margin-top: 44px; scroll-margin-top: 20px; }
+  .schedule-date h2 { margin-bottom: 16px; }
+  .bracket + .bracket { margin-top: 22px; }
+  .bracket h3 { margin: 0; padding: 8px 12px; background: var(--surface); border-radius: 6px 6px 0 0; }
+  .fixtures { list-style: none; padding: 0; margin: 0; border: 1px solid var(--border); border-radius: 0 0 6px 6px; }
+  .fixture {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr) 64px minmax(130px, 23%);
+    gap: 16px;
+    align-items: start;
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .fixture + .fixture { border-top: 1px solid var(--border); }
+  .match-meta { display: grid; gap: 2px; }
+  .match-number, .side-label, .location, .annotation { color: var(--muted); }
+  .match-number, .score { font-variant-numeric: tabular-nums; }
+  .kickoff { font-weight: 650; }
+  .matchup { display: grid; gap: 4px; }
+  .team { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+  .side-label { font-size: 0.72rem; }
+  .team-name { font-weight: 640; }
+  .match-result { display: grid; gap: 2px; }
+  .provisional { color: var(--accent); font-size: 0.73rem; }
+  @media (max-width: 740px) {
+    .fixture { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+    .match-meta { display: flex; flex-wrap: wrap; gap: 0 10px; }
+    .matchup, .location { grid-column: 1 / -1; }
+    .match-result { grid-row: 1; grid-column: 2; display: flex; align-items: baseline; gap: 5px; }
+    .location { padding-left: 42px; }
+  }
+</style>

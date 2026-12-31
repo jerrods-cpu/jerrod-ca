@@ -1,0 +1,1415 @@
+{
+  "competition": "SOCAL Fall League 2026 - 2027",
+  "records": [
+    {
+      "eventId": "48745",
+      "groupId": "526946",
+      "division": "BU10 - F1 SD",
+      "label": "SD",
+      "asOf": "2026-12-30T00:39:22.000Z",
+      "source": "122926_F1SD.pdf",
+      "fixtures": 84,
+      "scored": 73,
+      "addedScores": 7,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+          "teamIds": [
+            "4107608"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 0,
+          "losses": 0,
+          "points": 30,
+          "goalDifference": 43
+        },
+        {
+          "name": "South Bay FC BU10-Arroyo-Premier",
+          "teamIds": [
+            "4108712"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 9,
+          "draws": 1,
+          "losses": 1,
+          "points": 28,
+          "goalDifference": 30
+        },
+        {
+          "name": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+          "teamIds": [
+            "4090553"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 8,
+          "draws": 0,
+          "losses": 3,
+          "points": 24,
+          "goalDifference": 14
+        },
+        {
+          "name": "Albion SC San Diego BU10 Academy",
+          "teamIds": [
+            "4101222"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 7,
+          "draws": 1,
+          "losses": 2,
+          "points": 22,
+          "goalDifference": 18
+        },
+        {
+          "name": "SDSC Surf Escondido BU10 BLUE-ESC",
+          "teamIds": [
+            "4064495"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 0,
+          "losses": 5,
+          "points": 18,
+          "goalDifference": 1
+        },
+        {
+          "name": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+          "teamIds": [
+            "4105367"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 0,
+          "losses": 5,
+          "points": 18,
+          "goalDifference": -5
+        },
+        {
+          "name": "Express Soccer BU10 Premier Couchman",
+          "teamIds": [
+            "4054784"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 2,
+          "losses": 4,
+          "points": 17,
+          "goalDifference": 6
+        },
+        {
+          "name": "Coronado FC BU10 White - Polley",
+          "teamIds": [
+            "4118443"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 6,
+          "points": 13,
+          "goalDifference": -5
+        },
+        {
+          "name": "Rebels Soccer Club BU09 Elite",
+          "teamIds": [
+            "4110944"
+          ],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 1,
+          "losses": 3,
+          "points": 10,
+          "goalDifference": -2
+        },
+        {
+          "name": "Rebels Soccer Club BU10 Academy",
+          "teamIds": [
+            "4113202"
+          ],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 1,
+          "losses": 5,
+          "points": 10,
+          "goalDifference": -3
+        },
+        {
+          "name": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+          "teamIds": [
+            "4060306"
+          ],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "points": 9,
+          "goalDifference": -10
+        },
+        {
+          "name": "Albion SC San Diego BU10 Academy I",
+          "teamIds": [
+            "4101219"
+          ],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 9,
+          "points": 7,
+          "goalDifference": -31
+        },
+        {
+          "name": "City SC Carlsbad BU10 Premier - Menezes",
+          "teamIds": [
+            "4060302"
+          ],
+          "rank": 13,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 9,
+          "points": 7,
+          "goalDifference": -32
+        },
+        {
+          "name": "Vista Storm Soccer Club BU10 Elite",
+          "teamIds": [
+            "4117825"
+          ],
+          "rank": 14,
+          "shared": false,
+          "provisional": true,
+          "wins": 0,
+          "draws": 0,
+          "losses": 10,
+          "points": 0,
+          "goalDifference": -24
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523870",
+      "division": "BU10 - F1 Central",
+      "label": "Central",
+      "asOf": "2026-12-30T00:39:04.000Z",
+      "source": "122926_F1Central.pdf",
+      "fixtures": 48,
+      "scored": 43,
+      "addedScores": 4,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+          "teamIds": [
+            "4053583"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": false,
+          "wins": 11,
+          "draws": 0,
+          "losses": 1,
+          "points": 33,
+          "goalDifference": 59
+        },
+        {
+          "name": "Progressive Soccer Ozzy BU10 Yellow",
+          "teamIds": [
+            "4054727"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 8,
+          "draws": 0,
+          "losses": 2,
+          "points": 24,
+          "goalDifference": 22
+        },
+        {
+          "name": "ALBION SC Santa Ana BU10 Academy",
+          "teamIds": [
+            "4118705"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 1,
+          "losses": 5,
+          "points": 19,
+          "goalDifference": 12
+        },
+        {
+          "name": "Legends FC (CA) SGV BU10 Black",
+          "teamIds": [
+            "4091993"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 1,
+          "losses": 4,
+          "points": 16,
+          "goalDifference": 4
+        },
+        {
+          "name": "FC Scorpions (CA) BU10 Academy",
+          "teamIds": [
+            "4112109"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 6,
+          "points": 13,
+          "goalDifference": -10
+        },
+        {
+          "name": "Los Angeles International FC BU10 Blue",
+          "teamIds": [
+            "4101154"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 5,
+          "points": 12,
+          "goalDifference": 6
+        },
+        {
+          "name": "Boca Orange County BU10Pre-EA",
+          "teamIds": [
+            "4039307"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 7,
+          "points": 9,
+          "goalDifference": -22
+        },
+        {
+          "name": "SWAP BU10",
+          "teamIds": [
+            "4066162"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": false,
+          "wins": 0,
+          "draws": 1,
+          "losses": 11,
+          "points": 1,
+          "goalDifference": -71
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523865",
+      "division": "BU10 - F1 East",
+      "label": "East",
+      "asOf": "2026-12-30T00:38:02.000Z",
+      "source": "122926_F1East.pdf",
+      "fixtures": 84,
+      "scored": 70,
+      "addedScores": 11,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "Legends FC Desert Cities BU10",
+          "teamIds": [
+            "4061252"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 1,
+          "losses": 1,
+          "points": 31,
+          "goalDifference": 38
+        },
+        {
+          "name": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+          "teamIds": [
+            "4039262"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 9,
+          "draws": 1,
+          "losses": 1,
+          "points": 28,
+          "goalDifference": 28
+        },
+        {
+          "name": "Phenom Soccer Academy BU10 | I",
+          "teamIds": [
+            "4057691"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 7,
+          "draws": 0,
+          "losses": 2,
+          "points": 21,
+          "goalDifference": 32
+        },
+        {
+          "name": "Legends FC (CA) BU10 Gold",
+          "teamIds": [
+            "4058582"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 1,
+          "losses": 2,
+          "points": 19,
+          "goalDifference": 20
+        },
+        {
+          "name": "FC Premier Elite BU10 Blue",
+          "teamIds": [
+            "4048039"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 4,
+          "losses": 3,
+          "points": 16,
+          "goalDifference": -2
+        },
+        {
+          "name": "Titans FC Inland Empire BU10 Gold",
+          "teamIds": [
+            "4064603"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 3,
+          "losses": 4,
+          "points": 15,
+          "goalDifference": -3
+        },
+        {
+          "name": "City SC Southwest BU10 MUR PREMIER",
+          "teamIds": [
+            "4063293"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "points": 13,
+          "goalDifference": -10
+        },
+        {
+          "name": "Bell Gardens FC BU10 Next Level IE",
+          "teamIds": [
+            "4071662"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 5,
+          "points": 12,
+          "goalDifference": -2
+        },
+        {
+          "name": "Albion SC Riverside BU10 Academy",
+          "teamIds": [
+            "4113095"
+          ],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "points": 11,
+          "goalDifference": -1
+        },
+        {
+          "name": "Empire Surf BU10 Academy",
+          "teamIds": [
+            "4112569"
+          ],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "points": 10,
+          "goalDifference": -25
+        },
+        {
+          "name": "Empire Surf BU10 Academy North",
+          "teamIds": [
+            "4112570"
+          ],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 2,
+          "losses": 6,
+          "points": 8,
+          "goalDifference": -11
+        },
+        {
+          "name": "Empire SC BU10",
+          "teamIds": [
+            "4118052"
+          ],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 7,
+          "points": 7,
+          "goalDifference": -6
+        },
+        {
+          "name": "La Academia SC Kicks BU10 Elite",
+          "teamIds": [
+            "4113155"
+          ],
+          "rank": 13,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 5,
+          "points": 7,
+          "goalDifference": -15
+        },
+        {
+          "name": "Sporting California USA Coachella Valley BU10 Castellanos",
+          "teamIds": [
+            "4116389"
+          ],
+          "rank": 14,
+          "shared": false,
+          "provisional": true,
+          "wins": 1,
+          "draws": 0,
+          "losses": 9,
+          "points": 3,
+          "goalDifference": -43
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523861",
+      "division": "BU10 - F1 North",
+      "label": "North",
+      "asOf": "2026-12-30T00:37:13.000Z",
+      "source": "122926_F1North.pdf",
+      "fixtures": 72,
+      "scored": 63,
+      "addedScores": 2,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "Sherman Oaks Extreme SC BU10",
+          "teamIds": [
+            "4065494"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 9,
+          "draws": 2,
+          "losses": 1,
+          "points": 29,
+          "goalDifference": 35
+        },
+        {
+          "name": "TOTAL FUTBOL ACADEMY (CA) TFA-VC BU10 White",
+          "teamIds": [
+            "4098559"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 8,
+          "draws": 1,
+          "losses": 0,
+          "points": 25,
+          "goalDifference": 49
+        },
+        {
+          "name": "LAFC So Cal BU10 WHITE",
+          "teamIds": [
+            "4081829"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 1,
+          "losses": 5,
+          "points": 19,
+          "goalDifference": 13
+        },
+        {
+          "name": "Development Academy of CA BU10 Select",
+          "teamIds": [
+            "4065602"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 0,
+          "losses": 5,
+          "points": 18,
+          "goalDifference": 4
+        },
+        {
+          "name": "Club Deportivo La Esperanza BU10 I",
+          "teamIds": [
+            "4063563"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 1,
+          "losses": 5,
+          "points": 16,
+          "goalDifference": 9
+        },
+        {
+          "name": "Kickers FC (CA) BU10- Phoenix",
+          "teamIds": [
+            "4108567"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 1,
+          "losses": 5,
+          "points": 16,
+          "goalDifference": -3
+        },
+        {
+          "name": "Sporting So-Cal Soccer Club BU10 Select",
+          "teamIds": [
+            "4031495"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 0,
+          "losses": 5,
+          "points": 15,
+          "goalDifference": 0
+        },
+        {
+          "name": "Santa Barbara Soccer Club BU10 White - Alonso",
+          "teamIds": [
+            "4112761"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 2,
+          "losses": 4,
+          "points": 14,
+          "goalDifference": 0
+        },
+        {
+          "name": "Valley United SC BU10 Pre EA",
+          "teamIds": [
+            "4118691"
+          ],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 6,
+          "points": 12,
+          "goalDifference": 9
+        },
+        {
+          "name": "LA Surf Soccer Club LC BU10 - SOCAL",
+          "teamIds": [
+            "4065080"
+          ],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 6,
+          "points": 12,
+          "goalDifference": -22
+        },
+        {
+          "name": "Oaks FC BU10 Red",
+          "teamIds": [
+            "4281213"
+          ],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 0,
+          "losses": 8,
+          "points": 6,
+          "goalDifference": -35
+        },
+        {
+          "name": "Los Angeles Bulls Soccer Club BU10 Pre-MLS Next",
+          "teamIds": [
+            "4045633"
+          ],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 1,
+          "draws": 0,
+          "losses": 9,
+          "points": 3,
+          "goalDifference": -59
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523863",
+      "division": "BU10 - F1 North II",
+      "label": "North II",
+      "asOf": "2026-12-30T00:36:11.000Z",
+      "source": "122926_F1North2.pdf",
+      "fixtures": 36,
+      "scored": 33,
+      "addedScores": 1,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "Legends FC Santa Clarita SCV BU10",
+          "teamIds": [
+            "4041308"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 0,
+          "losses": 1,
+          "points": 30,
+          "goalDifference": 40
+        },
+        {
+          "name": "Bakersfield Alliance BU10",
+          "teamIds": [
+            "4055750"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 9,
+          "draws": 0,
+          "losses": 2,
+          "points": 27,
+          "goalDifference": 24
+        },
+        {
+          "name": "Eagle Soccer Club KC BU10",
+          "teamIds": [
+            "4111758"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 1,
+          "losses": 5,
+          "points": 16,
+          "goalDifference": 4
+        },
+        {
+          "name": "South Valley Surf SC BU10",
+          "teamIds": [
+            "4018240"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 7,
+          "points": 12,
+          "goalDifference": -4
+        },
+        {
+          "name": "City SC Antelope Valley BU10",
+          "teamIds": [
+            "4060633"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 1,
+          "losses": 7,
+          "points": 10,
+          "goalDifference": -12
+        },
+        {
+          "name": "LASC-SCV BU10 Black",
+          "teamIds": [
+            "4065710"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": false,
+          "wins": 1,
+          "draws": 0,
+          "losses": 10,
+          "points": 3,
+          "goalDifference": -52
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523867",
+      "division": "BU10 - F1 South",
+      "label": "South",
+      "asOf": "2026-12-30T00:38:22.000Z",
+      "source": "122926_F1South.pdf",
+      "fixtures": 78,
+      "scored": 65,
+      "addedScores": 5,
+      "conflicts": [],
+      "teams": [
+        {
+          "name": "Laguna United FC BU10-Blue",
+          "teamIds": [
+            "4068470"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 1,
+          "losses": 1,
+          "points": 31,
+          "goalDifference": 30
+        },
+        {
+          "name": "California Football Academy CFA OC SC BU10 Goicochea",
+          "teamIds": [
+            "4050407"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 0,
+          "losses": 1,
+          "points": 30,
+          "goalDifference": 38
+        },
+        {
+          "name": "West Coast F.C. BU10 Navy",
+          "teamIds": [
+            "4112648"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 8,
+          "draws": 0,
+          "losses": 2,
+          "points": 24,
+          "goalDifference": 32
+        },
+        {
+          "name": "Pateadores Soccer Club NB BU10",
+          "teamIds": [
+            "4062629"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 2,
+          "losses": 3,
+          "points": 20,
+          "goalDifference": 8
+        },
+        {
+          "name": "Inter Academy Rockers BU10 Black",
+          "teamIds": [
+            "4110314"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "points": 13,
+          "goalDifference": 0
+        },
+        {
+          "name": "Slammers FC BU10 ES I",
+          "teamIds": [
+            "4103619"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "points": 13,
+          "goalDifference": -10
+        },
+        {
+          "name": "SoCal Reds FC BU10-PREMIER II MO",
+          "teamIds": [
+            "4083341"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 2,
+          "losses": 4,
+          "points": 11,
+          "goalDifference": -9
+        },
+        {
+          "name": "Strikers FC Irvine Bu10-Lopez*",
+          "teamIds": [
+            "4039807"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 5,
+          "points": 9,
+          "goalDifference": 1
+        },
+        {
+          "name": "Pateadores Soccer Club IRV BU10",
+          "teamIds": [
+            "4055145"
+          ],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 3,
+          "losses": 5,
+          "points": 9,
+          "goalDifference": -13
+        },
+        {
+          "name": "Pateadores Soccer Club SOC BU10",
+          "teamIds": [
+            "4036978"
+          ],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 7,
+          "points": 9,
+          "goalDifference": -14
+        },
+        {
+          "name": "California Football Academy CFA OC BU10 Needham White",
+          "teamIds": [
+            "4050373"
+          ],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 7,
+          "points": 9,
+          "goalDifference": -17
+        },
+        {
+          "name": "San Clemente Surf Soccer BU10 Merritt",
+          "teamIds": [
+            "4106334"
+          ],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 6,
+          "points": 7,
+          "goalDifference": -19
+        },
+        {
+          "name": "Zeta Academy BU10 CM-KEELER",
+          "teamIds": [
+            "4075607"
+          ],
+          "rank": 13,
+          "shared": false,
+          "provisional": true,
+          "wins": 0,
+          "draws": 3,
+          "losses": 8,
+          "points": 3,
+          "goalDifference": -27
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": "523868",
+      "division": "BU10 - F1 West",
+      "label": "West",
+      "asOf": "2026-12-30T00:38:43.000Z",
+      "source": "122926_F1West.pdf",
+      "fixtures": 78,
+      "scored": 71,
+      "addedScores": 3,
+      "conflicts": [
+        {
+          "matchNumber": "4289",
+          "snapshot": "7-0",
+          "pdf": "6 - 1",
+          "selected": "pdf"
+        }
+      ],
+      "teams": [
+        {
+          "name": "LA Breakers FC BU10 Blue",
+          "teamIds": [
+            "4105007"
+          ],
+          "rank": 1,
+          "shared": false,
+          "provisional": false,
+          "wins": 10,
+          "draws": 1,
+          "losses": 0,
+          "points": 31,
+          "goalDifference": 36
+        },
+        {
+          "name": "Beach Futbol Club BU10 ES Valverde",
+          "teamIds": [
+            "4060810"
+          ],
+          "rank": 2,
+          "shared": false,
+          "provisional": false,
+          "wins": 9,
+          "draws": 1,
+          "losses": 2,
+          "points": 28,
+          "goalDifference": 26
+        },
+        {
+          "name": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+          "teamIds": [
+            "4117454"
+          ],
+          "rank": 3,
+          "shared": false,
+          "provisional": false,
+          "wins": 9,
+          "draws": 0,
+          "losses": 3,
+          "points": 27,
+          "goalDifference": 34
+        },
+        {
+          "name": "Beach Futbol Club BU10 SB Dodds",
+          "teamIds": [
+            "4060988"
+          ],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 6,
+          "draws": 2,
+          "losses": 3,
+          "points": 20,
+          "goalDifference": 19
+        },
+        {
+          "name": "Beach Futbol Club BU10 LB Payeras",
+          "teamIds": [
+            "4060979"
+          ],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 3,
+          "losses": 3,
+          "points": 18,
+          "goalDifference": 18
+        },
+        {
+          "name": "Culver City Football Club CCFC BU10 Grey",
+          "teamIds": [
+            "4118205"
+          ],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 3,
+          "losses": 4,
+          "points": 18,
+          "goalDifference": 4
+        },
+        {
+          "name": "FRAM SC BU10 Pre Academy 2",
+          "teamIds": [
+            "4081854"
+          ],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 3,
+          "losses": 5,
+          "points": 12,
+          "goalDifference": 11
+        },
+        {
+          "name": "LA Monsters FC Southbay BU10 Martinez",
+          "teamIds": [
+            "4112393"
+          ],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 3,
+          "losses": 5,
+          "points": 12,
+          "goalDifference": -11
+        },
+        {
+          "name": "Bell Gardens FC BU10 Next Level",
+          "teamIds": [
+            "4071640"
+          ],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 6,
+          "points": 12,
+          "goalDifference": -14
+        },
+        {
+          "name": "Athletic Soccer Club South Bay BU10 Navy",
+          "teamIds": [
+            "4102574"
+          ],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "points": 11,
+          "goalDifference": -11
+        },
+        {
+          "name": "Possible FC BU10 Academy",
+          "teamIds": [
+            "4110420"
+          ],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 6,
+          "points": 7,
+          "goalDifference": -16
+        },
+        {
+          "name": "City SC South Bay BU10 Pre-Academy 2",
+          "teamIds": [
+            "4112978"
+          ],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 8,
+          "points": 7,
+          "goalDifference": -24
+        },
+        {
+          "name": "Bell Gardens FC BU10 LB",
+          "teamIds": [
+            "4350554"
+          ],
+          "rank": 13,
+          "shared": false,
+          "provisional": true,
+          "wins": 0,
+          "draws": 0,
+          "losses": 11,
+          "points": 0,
+          "goalDifference": -72
+        }
+      ]
+    },
+    {
+      "eventId": "48745",
+      "groupId": null,
+      "division": "BU10 - Pre-Elite 7v7",
+      "label": "Pre-Elite 7v7",
+      "asOf": "2026-12-30T00:37:36.000Z",
+      "source": "122926_Elite.pdf",
+      "fixtures": 98,
+      "scored": 89,
+      "excludedPlayoffMatches": [
+        "31560",
+        "31561",
+        "31562"
+      ],
+      "teams": [
+        {
+          "name": "Rebels Soccer Club BU10 Elite",
+          "teamIds": [],
+          "rank": 1,
+          "shared": false,
+          "provisional": true,
+          "wins": 11,
+          "draws": 1,
+          "losses": 1,
+          "points": 34,
+          "goalDifference": 40
+        },
+        {
+          "name": "TOTAL FUTBOL ACADEMY (CA) TFA-Pro BU10",
+          "teamIds": [],
+          "rank": 2,
+          "shared": false,
+          "provisional": true,
+          "wins": 11,
+          "draws": 0,
+          "losses": 2,
+          "points": 33,
+          "goalDifference": 61
+        },
+        {
+          "name": "Legends FC (CA) BU10",
+          "teamIds": [],
+          "rank": 3,
+          "shared": false,
+          "provisional": true,
+          "wins": 10,
+          "draws": 1,
+          "losses": 1,
+          "points": 31,
+          "goalDifference": 30
+        },
+        {
+          "name": "LAFC So Cal BU10 GOLD",
+          "teamIds": [],
+          "rank": 4,
+          "shared": false,
+          "provisional": true,
+          "wins": 8,
+          "draws": 1,
+          "losses": 5,
+          "points": 25,
+          "goalDifference": 18
+        },
+        {
+          "name": "FRAM SC BU10 Pre Academy",
+          "teamIds": [],
+          "rank": 5,
+          "shared": false,
+          "provisional": true,
+          "wins": 7,
+          "draws": 1,
+          "losses": 6,
+          "points": 22,
+          "goalDifference": 4
+        },
+        {
+          "name": "City SC Southwest BU10 MUR PRE ELITE",
+          "teamIds": [],
+          "rank": 6,
+          "shared": false,
+          "provisional": true,
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "points": 21,
+          "goalDifference": 18
+        },
+        {
+          "name": "City SC Carlsbad BU10 Pre MLS NEXT - Resende",
+          "teamIds": [],
+          "rank": 7,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 1,
+          "losses": 7,
+          "points": 16,
+          "goalDifference": -2
+        },
+        {
+          "name": "Rebels Central BU10 Pre-Elite",
+          "teamIds": [],
+          "rank": 8,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 3,
+          "losses": 6,
+          "points": 15,
+          "goalDifference": -13
+        },
+        {
+          "name": "Zeta Academy BU10 GOLD",
+          "teamIds": [],
+          "rank": 9,
+          "shared": false,
+          "provisional": true,
+          "wins": 5,
+          "draws": 0,
+          "losses": 7,
+          "points": 15,
+          "goalDifference": -25
+        },
+        {
+          "name": "City SC South Bay BU10 Pre-Academy",
+          "teamIds": [],
+          "rank": 10,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 1,
+          "losses": 8,
+          "points": 13,
+          "goalDifference": -20
+        },
+        {
+          "name": "Albion SC Santa Monica BU10 Academy",
+          "teamIds": [],
+          "rank": 11,
+          "shared": false,
+          "provisional": true,
+          "wins": 4,
+          "draws": 0,
+          "losses": 8,
+          "points": 12,
+          "goalDifference": -14
+        },
+        {
+          "name": "Anaheim Futbol Club BU10PDA-Sandoval",
+          "teamIds": [],
+          "rank": 12,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 10,
+          "points": 9,
+          "goalDifference": -28
+        },
+        {
+          "name": "Rangers FC BU10-White",
+          "teamIds": [],
+          "rank": 13,
+          "shared": false,
+          "provisional": true,
+          "wins": 3,
+          "draws": 0,
+          "losses": 10,
+          "points": 9,
+          "goalDifference": -44
+        },
+        {
+          "name": "SDSC Surf BU10 Blue",
+          "teamIds": [],
+          "rank": 14,
+          "shared": false,
+          "provisional": true,
+          "wins": 2,
+          "draws": 1,
+          "losses": 10,
+          "points": 7,
+          "goalDifference": -25
+        }
+      ]
+    }
+  ]
+}
