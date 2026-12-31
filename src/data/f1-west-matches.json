@@ -1,0 +1,643 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=523868",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 West",
+  "scheduleComplete": true,
+  "sourceCapturedAt": "2026-11-14T22:40:50.525Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:44:11.308Z",
+  "matches": [
+    {
+      "matchNumber": "4218",
+      "scheduledAt": "2026-09-12T09:00:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4219",
+      "scheduledAt": "2026-09-12T09:00:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4222",
+      "scheduledAt": "2026-09-12T11:40:00-07:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4221",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4223",
+      "scheduledAt": "2026-09-12T13:00:00-07:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": 8,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4220",
+      "scheduledAt": "2026-09-12T14:30:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4229",
+      "scheduledAt": "2026-09-19T11:40:00-07:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4228",
+      "scheduledAt": "2026-09-19T12:15:00-07:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4224",
+      "scheduledAt": "2026-09-19T12:20:00-07:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": 7,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4226",
+      "scheduledAt": "2026-09-19T13:40:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4227",
+      "scheduledAt": "2026-09-19T14:40:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": 3,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4225",
+      "scheduledAt": "2026-09-19T15:45:00-07:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4230",
+      "scheduledAt": "2026-09-20T08:00:00-07:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": 8,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4232",
+      "scheduledAt": "2026-09-20T09:00:00-07:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4231",
+      "scheduledAt": "2026-09-20T11:30:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4234",
+      "scheduledAt": "2026-09-20T11:35:00-07:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4233",
+      "scheduledAt": "2026-09-20T12:15:00-07:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4235",
+      "scheduledAt": "2026-09-20T15:05:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4236",
+      "scheduledAt": "2026-09-26T08:45:00-07:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4238",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4237",
+      "scheduledAt": "2026-09-26T12:15:00-07:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4240",
+      "scheduledAt": "2026-09-26T13:00:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4239",
+      "scheduledAt": "2026-09-26T13:15:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4241",
+      "scheduledAt": "2026-09-26T15:55:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": 8,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4243",
+      "scheduledAt": "2026-10-03T08:00:00-07:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "cancelled"
+    },
+    {
+      "matchNumber": "4242",
+      "scheduledAt": "2026-10-03T09:00:00-07:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4247",
+      "scheduledAt": "2026-10-03T14:40:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4248",
+      "scheduledAt": "2026-10-10T09:00:00-07:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": 4,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4250",
+      "scheduledAt": "2026-10-10T10:50:00-07:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4253",
+      "scheduledAt": "2026-10-10T11:50:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4249",
+      "scheduledAt": "2026-10-10T13:40:00-07:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4252",
+      "scheduledAt": "2026-10-10T13:40:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4251",
+      "scheduledAt": "2026-10-10T14:30:00-07:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4258",
+      "scheduledAt": "2026-10-11T08:00:00-07:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4256",
+      "scheduledAt": "2026-10-11T09:00:00-07:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4254",
+      "scheduledAt": "2026-10-11T09:25:00-07:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4255",
+      "scheduledAt": "2026-10-11T13:15:00-07:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4261",
+      "scheduledAt": "2026-10-17T08:00:00-07:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": 8,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4265",
+      "scheduledAt": "2026-10-17T08:00:00-07:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4263",
+      "scheduledAt": "2026-10-17T09:25:00-07:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4260",
+      "scheduledAt": "2026-10-17T10:10:00-07:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4262",
+      "scheduledAt": "2026-10-17T10:10:00-07:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": 7,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4264",
+      "scheduledAt": "2026-10-17T14:40:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": 11,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4259",
+      "scheduledAt": "2026-10-18T13:40:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": 3,
+      "awayScore": 11
+    },
+    {
+      "matchNumber": "4266",
+      "scheduledAt": "2026-10-24T09:00:00-07:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": 7,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4269",
+      "scheduledAt": "2026-10-24T09:00:00-07:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4271",
+      "scheduledAt": "2026-10-24T09:20:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4270",
+      "scheduledAt": "2026-10-24T10:25:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": 9,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4267",
+      "scheduledAt": "2026-10-24T12:40:00-07:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4268",
+      "scheduledAt": "2026-10-24T13:15:00-07:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4244",
+      "scheduledAt": "2026-10-25T12:30:00-07:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4273",
+      "scheduledAt": "2026-11-01T08:15:00-08:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 1,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4274",
+      "scheduledAt": "2026-11-01T08:45:00-08:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4276",
+      "scheduledAt": "2026-11-01T09:00:00-08:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4272",
+      "scheduledAt": "2026-11-01T09:25:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4275",
+      "scheduledAt": "2026-11-01T12:15:00-08:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4277",
+      "scheduledAt": "2026-11-01T12:55:00-08:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 4,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4282",
+      "scheduledAt": "2026-11-07T08:00:00-08:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "LA Breakers FC BU10 Blue",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4283",
+      "scheduledAt": "2026-11-07T09:00:00-08:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4278",
+      "scheduledAt": "2026-11-07T10:25:00-08:00",
+      "homeTeam": "Beach Futbol Club BU10 SB Dodds",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4281",
+      "scheduledAt": "2026-11-07T13:40:00-08:00",
+      "homeTeam": "FRAM SC BU10 Pre Academy 2",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": 11,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4279",
+      "scheduledAt": "2026-11-07T14:40:00-08:00",
+      "homeTeam": "Beach Futbol Club BU10 LB Payeras",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4280",
+      "scheduledAt": "2026-11-07T14:40:00-08:00",
+      "homeTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "awayTeam": "Beach Futbol Club BU10 ES Valverde",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4292",
+      "scheduledAt": "2026-11-08T08:00:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4294",
+      "scheduledAt": "2026-11-08T09:00:00-08:00",
+      "homeTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4291",
+      "scheduledAt": "2026-11-08T09:25:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 5,
+      "awayScore": 11
+    },
+    {
+      "matchNumber": "4295",
+      "scheduledAt": "2026-11-08T13:00:00-08:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4293",
+      "scheduledAt": "2026-11-08T13:55:00-08:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4290",
+      "scheduledAt": "2026-11-08T14:25:00-08:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4287",
+      "scheduledAt": "2026-11-14T08:00:00-08:00",
+      "homeTeam": "TOTAL FUTBOL ACADEMY (CA) TFA-SELA BU10 WHITE",
+      "awayTeam": "Culver City Football Club CCFC BU10 Grey",
+      "homeScore": 4,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4285",
+      "scheduledAt": "2026-11-14T09:00:00-08:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "Beach Futbol Club BU10 SB Dodds",
+      "homeScore": 5,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4286",
+      "scheduledAt": "2026-11-14T09:25:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 LB",
+      "awayTeam": "City SC South Bay BU10 Pre-Academy 2",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4284",
+      "scheduledAt": "2026-11-14T10:25:00-08:00",
+      "homeTeam": "Athletic Soccer Club South Bay BU10 Navy",
+      "awayTeam": "Beach Futbol Club BU10 LB Payeras",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4288",
+      "scheduledAt": "2026-11-14T12:35:00-08:00",
+      "homeTeam": "Possible FC BU10 Academy",
+      "awayTeam": "FRAM SC BU10 Pre Academy 2",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4289",
+      "scheduledAt": "2026-11-14T13:00:00-08:00",
+      "homeTeam": "LA Breakers FC BU10 Blue",
+      "awayTeam": "LA Monsters FC Southbay BU10 Martinez",
+      "homeScore": 7,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4245",
+      "scheduledAt": "2026-11-15T09:00:00-08:00",
+      "homeTeam": "Culver City Football Club CCFC BU10 Grey",
+      "awayTeam": "Bell Gardens FC BU10 LB",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4257",
+      "scheduledAt": "2026-11-15T12:00:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level",
+      "awayTeam": "Possible FC BU10 Academy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4246",
+      "scheduledAt": "2026-11-15T13:25:00-08:00",
+      "homeTeam": "Beach Futbol Club BU10 ES Valverde",
+      "awayTeam": "Bell Gardens FC BU10 Next Level",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ],
+  "sourceFile": "111426_F1West_GotSport.html",
+  "sourceTimeBasis": "file-modified"
+}

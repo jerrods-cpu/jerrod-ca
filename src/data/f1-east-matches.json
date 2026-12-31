@@ -1,0 +1,698 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=523865",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 East",
+  "scheduleComplete": true,
+  "sourceCapturedAt": "2026-11-14T22:40:50.523Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:44:10.872Z",
+  "matches": [
+    {
+      "matchNumber": "4056",
+      "scheduledAt": "2026-09-12T08:00:00-07:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 4,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4061",
+      "scheduledAt": "2026-09-12T08:00:00-07:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4058",
+      "scheduledAt": "2026-09-12T09:25:00-07:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": 0,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4057",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": 10,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4059",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4060",
+      "scheduledAt": "2026-09-12T13:40:00-07:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 1,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4062",
+      "scheduledAt": "2026-09-12T13:40:00-07:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4064",
+      "scheduledAt": "2026-09-19T08:00:00-07:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4067",
+      "scheduledAt": "2026-09-19T09:00:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": 2,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4066",
+      "scheduledAt": "2026-09-19T09:25:00-07:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": 5,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4069",
+      "scheduledAt": "2026-09-19T09:25:00-07:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4068",
+      "scheduledAt": "2026-09-19T10:50:00-07:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4065",
+      "scheduledAt": "2026-09-19T12:15:00-07:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": 7,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4063",
+      "scheduledAt": "2026-09-19T18:40:00-07:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 10,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4070",
+      "scheduledAt": "2026-09-20T08:00:00-07:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4072",
+      "scheduledAt": "2026-09-20T10:50:00-07:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4074",
+      "scheduledAt": "2026-09-20T10:50:00-07:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4071",
+      "scheduledAt": "2026-09-20T11:50:00-07:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4075",
+      "scheduledAt": "2026-09-20T11:50:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": 0,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4076",
+      "scheduledAt": "2026-09-20T13:15:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4073",
+      "scheduledAt": "2026-09-20T14:00:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4078",
+      "scheduledAt": "2026-09-26T08:30:00-07:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4079",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4080",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4082",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": 7,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4077",
+      "scheduledAt": "2026-09-26T12:15:00-07:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4083",
+      "scheduledAt": "2026-09-26T15:55:00-07:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": 4,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4081",
+      "scheduledAt": "2026-09-26T17:15:00-07:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": 0,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4084",
+      "scheduledAt": "2026-10-03T09:25:00-07:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4085",
+      "scheduledAt": "2026-10-03T13:40:00-07:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4090",
+      "scheduledAt": "2026-10-03T14:00:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4087",
+      "scheduledAt": "2026-10-03T15:05:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4095",
+      "scheduledAt": "2026-10-10T09:00:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4093",
+      "scheduledAt": "2026-10-10T13:30:00-07:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4094",
+      "scheduledAt": "2026-10-10T14:40:00-07:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4096",
+      "scheduledAt": "2026-10-10T15:00:00-07:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 3,
+      "awayScore": 11
+    },
+    {
+      "matchNumber": "4091",
+      "scheduledAt": "2026-10-10T15:05:00-07:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4097",
+      "scheduledAt": "2026-10-10T16:30:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4092",
+      "scheduledAt": "2026-10-10T17:15:00-07:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4098",
+      "scheduledAt": "2026-10-11T08:00:00-07:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4099",
+      "scheduledAt": "2026-10-11T09:25:00-07:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4100",
+      "scheduledAt": "2026-10-11T10:50:00-07:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4103",
+      "scheduledAt": "2026-10-11T10:50:00-07:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4104",
+      "scheduledAt": "2026-10-11T11:50:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4111",
+      "scheduledAt": "2026-10-17T11:50:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4106",
+      "scheduledAt": "2026-10-17T13:40:00-07:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4108",
+      "scheduledAt": "2026-10-17T13:40:00-07:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": 9,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4107",
+      "scheduledAt": "2026-10-17T15:05:00-07:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4110",
+      "scheduledAt": "2026-10-17T15:05:00-07:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4109",
+      "scheduledAt": "2026-10-17T15:55:00-07:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4105",
+      "scheduledAt": "2026-10-17T17:15:00-07:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4112",
+      "scheduledAt": "2026-10-24T09:25:00-07:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": 4,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4118",
+      "scheduledAt": "2026-10-24T10:50:00-07:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4114",
+      "scheduledAt": "2026-10-24T11:50:00-07:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4117",
+      "scheduledAt": "2026-10-24T12:50:00-07:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4113",
+      "scheduledAt": "2026-10-24T16:00:00-07:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4116",
+      "scheduledAt": "2026-10-24T17:15:00-07:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4125",
+      "scheduledAt": "2026-11-01T08:45:00-08:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4124",
+      "scheduledAt": "2026-11-01T09:25:00-08:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4122",
+      "scheduledAt": "2026-11-01T10:00:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4120",
+      "scheduledAt": "2026-11-01T10:50:00-08:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": 0,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4123",
+      "scheduledAt": "2026-11-01T10:50:00-08:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4121",
+      "scheduledAt": "2026-11-01T12:15:00-08:00",
+      "homeTeam": "Phenom Soccer Academy BU10 | I",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4119",
+      "scheduledAt": "2026-11-01T14:00:00-08:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4130",
+      "scheduledAt": "2026-11-07T08:00:00-08:00",
+      "homeTeam": "La Academia SC Kicks BU10 Elite",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4129",
+      "scheduledAt": "2026-11-07T09:25:00-08:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4126",
+      "scheduledAt": "2026-11-07T10:50:00-08:00",
+      "homeTeam": "Legends FC (CA) BU10 Gold",
+      "awayTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4128",
+      "scheduledAt": "2026-11-07T13:40:00-08:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "Empire SC BU10",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4131",
+      "scheduledAt": "2026-11-07T13:40:00-08:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "Legends FC Desert Cities BU10",
+      "homeScore": 6,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4127",
+      "scheduledAt": "2026-11-07T14:25:00-08:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "homeScore": 2,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4138",
+      "scheduledAt": "2026-11-08T10:25:00-08:00",
+      "homeTeam": "Albion SC Riverside BU10 Academy",
+      "awayTeam": "Bell Gardens FC BU10 Next Level IE",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4088",
+      "scheduledAt": "2026-11-08T12:30:00-08:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4086",
+      "scheduledAt": "2026-11-08T15:05:00-08:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": 8,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4132",
+      "scheduledAt": "2026-11-14T08:00:00-08:00",
+      "homeTeam": "Empire SC BU10",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4137",
+      "scheduledAt": "2026-11-14T08:00:00-08:00",
+      "homeTeam": "Celtic Soccer Club (S-CA) BU10 Shamrock",
+      "awayTeam": "Legends FC (CA) BU10 Gold",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4134",
+      "scheduledAt": "2026-11-14T10:50:00-08:00",
+      "homeTeam": "Bell Gardens FC BU10 Next Level IE",
+      "awayTeam": "City SC Southwest BU10 MUR PREMIER",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4133",
+      "scheduledAt": "2026-11-14T14:20:00-08:00",
+      "homeTeam": "Empire Surf BU10 Academy North",
+      "awayTeam": "Empire Surf BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4136",
+      "scheduledAt": "2026-11-14T17:15:00-08:00",
+      "homeTeam": "Sporting California USA Coachella Valley BU10 Castellanos",
+      "awayTeam": "Phenom Soccer Academy BU10 | I",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4135",
+      "scheduledAt": "2026-11-14T18:40:00-08:00",
+      "homeTeam": "Legends FC Desert Cities BU10",
+      "awayTeam": "FC Premier Elite BU10 Blue",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4139",
+      "scheduledAt": "2026-11-15T08:30:00-08:00",
+      "homeTeam": "FC Premier Elite BU10 Blue",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4089",
+      "scheduledAt": "2026-11-21T09:00:00-08:00",
+      "homeTeam": "Empire Surf BU10 Academy",
+      "awayTeam": "Titans FC Inland Empire BU10 Gold",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4115",
+      "scheduledAt": "2026-11-21T12:15:00-08:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "La Academia SC Kicks BU10 Elite",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4102",
+      "scheduledAt": "2026-11-22T12:15:00-08:00",
+      "homeTeam": "City SC Southwest BU10 MUR PREMIER",
+      "awayTeam": "Albion SC Riverside BU10 Academy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4101",
+      "scheduledAt": "2026-12-06T08:00:00-08:00",
+      "homeTeam": "Titans FC Inland Empire BU10 Gold",
+      "awayTeam": "Empire Surf BU10 Academy North",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    }
+  ],
+  "sourceFile": "111426_F1East_GotSport.html",
+  "sourceTimeBasis": "file-modified"
+}

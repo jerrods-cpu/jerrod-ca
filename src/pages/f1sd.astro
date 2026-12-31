@@ -1,0 +1,299 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import sd from "../data/f1sd-matches.json";
+import central from "../data/f1-central-matches.json";
+import east from "../data/f1-east-matches.json";
+import north from "../data/f1-north-matches.json";
+import northII from "../data/f1-north-ii-matches.json";
+import south from "../data/f1-south-matches.json";
+import west from "../data/f1-west-matches.json";
+import { calculateStandings } from "../lib/f1-standings.mjs";
+
+const snapshots = [sd, central, east, north, northII, south, west];
+const refreshFormatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Los_Angeles",
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+  hour: "numeric",
+  minute: "2-digit",
+  timeZoneName: "short",
+});
+const matchFormatter = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Los_Angeles",
+  month: "short",
+  day: "numeric",
+  hour: "numeric",
+  minute: "2-digit",
+  timeZoneName: "short",
+});
+---
+
+<BaseLayout
+  title="Unofficial BU10 Flight 1 Standings | SOCAL Fall League 2026–27"
+  description="Unofficial standings and remaining strength of schedule for SOCAL Fall League 2026–27, Male U10 Flight 1 divisions."
+  noindex
+>
+  <section class="section standings-section">
+    <div class="container">
+      <div class="eyebrow">SOCAL Fall League 2026–27 · Male U10</div>
+      <div class="title-row">
+        <h1 class="f1-title">BU10 Flight 1 standings</h1>
+        <span class="unofficial">Unofficial</span>
+      </div>
+
+      <p class="lede">
+        Calculated from posted match results using three points for a win and
+        one for a draw. Remaining SOS is the mean current points per game of
+        each future opponent; <strong>higher means a tougher remaining schedule</strong>.
+        Match status and future fixtures are evaluated at each source's listed time;
+        a saved file's modification time may differ from when it was captured.
+      </p>
+
+      {snapshots.map((snapshot) => {
+        const { standings, pendingResults, cancelledMatches, postponedMatches } = calculateStandings(snapshot);
+        const sourceTime = snapshot.sourceCapturedAt ?? snapshot.refreshedAt;
+        return (
+          <section class="division" aria-label={`${snapshot.division} standings`}>
+            <h2 class="division-title">{snapshot.division}</h2>
+            <p class="refresh muted">
+              {snapshot.sourceTimeBasis === "file-modified" ? "Saved file modified " : "Schedule captured "}
+              {refreshFormatter.format(new Date(sourceTime))}
+              {snapshot.importedAt && <> and imported {refreshFormatter.format(new Date(snapshot.importedAt))}</>}
+              {" "}· <a href={snapshot.sourceUrl}>GotSport schedule</a>.
+            </p>
+            {snapshot.scheduleComplete === false && (
+              <p class="muted">Remaining SOS and SOS Rank are unavailable because this source does not contain a complete remaining schedule.</p>
+            )}
+            <div class="table-wrap" role="region" aria-label={`${snapshot.division} standings`} tabindex="0">
+              <table>
+                <thead><tr>
+                  <th scope="col" class="rank">Rank</th><th scope="col" class="team">Team</th>
+                  <th scope="col">P</th><th scope="col">W</th><th scope="col">D</th><th scope="col">L</th>
+                  <th scope="col">GF</th><th scope="col">GA</th><th scope="col">GD</th><th scope="col">Pts</th>
+                  <th scope="col" class="sos">Remaining SOS</th><th scope="col" class="sos-rank">SOS Rank</th>
+                </tr></thead>
+                <tbody>{standings.map((entry) => (
+                  <tr>
+                    <td class="rank">{entry.rank}</td><th scope="row" class="team">{entry.team}</th>
+                    <td>{entry.played}</td><td>{entry.wins}</td><td>{entry.draws}</td><td>{entry.losses}</td>
+                    <td>{entry.goalsFor}</td><td>{entry.goalsAgainst}</td>
+                    <td>{entry.goalDifference > 0 ? "+" : ""}{entry.goalDifference}</td>
+                    <td class="points">{entry.points}</td>
+                    <td class="sos">{entry.remainingSos === null ? "—" : entry.remainingSos.toFixed(2)}</td>
+                    <td class="sos-rank">{entry.sosRank === null ? "—" : entry.sosRank}</td>
+                  </tr>
+                ))}</tbody>
+              </table>
+            </div>
+            <p class="key muted">P played · W wins · D draws · L losses · GF goals for · GA goals against · GD goal difference · Pts points · SOS Rank: 1 = hardest remaining schedule.</p>
+            {cancelledMatches.length > 0 && (
+              <aside class="notice cancelled">
+                <h3>Cancelled matches</h3>
+                <p>These fixtures are excluded from standings and Remaining SOS until a score or confirmed makeup is posted.</p>
+                <ul>{cancelledMatches.map((match) => (
+                  <li><strong>Match {match.matchNumber}</strong> · {match.homeTeam} vs. {match.awayTeam} · originally {matchFormatter.format(new Date(match.scheduledAt))}
+                    {match.sourceDateUnconfirmed && <> · GotSport lists {match.sourceDateUnconfirmed} as “Other,” with no kickoff time; status unconfirmed</>}</li>
+                ))}</ul>
+              </aside>
+            )}
+            {postponedMatches.length > 0 && (
+              <aside class="notice postponed">
+                <h3>Postponed matches</h3>
+                <p>These fixtures are marked postponed and are excluded from standings and Remaining SOS until a score or confirmed makeup is posted.</p>
+                <ul>{postponedMatches.map((match) => (
+                  <li><strong>Match {match.matchNumber}</strong> · {match.homeTeam} vs. {match.awayTeam} · listed {matchFormatter.format(new Date(match.scheduledAt))}
+                    {match.sourceDateUnconfirmed && <> · GotSport lists {match.sourceDateUnconfirmed} as “Other,” with no kickoff time; status unconfirmed</>}</li>
+                ))}</ul>
+              </aside>
+            )}
+            {pendingResults.length > 0 && (
+              <aside class="notice pending">
+                <h3>Pending results</h3>
+                <p>These past fixtures have no posted score or explicit cancellation or postponement; their status is unconfirmed.</p>
+                <ul>{pendingResults.map((match) => (
+                  <li><strong>Match {match.matchNumber}</strong> · {match.homeTeam} vs. {match.awayTeam} · {matchFormatter.format(new Date(match.scheduledAt))}</li>
+                ))}</ul>
+              </aside>
+            )}
+          </section>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .standings-section {
+    padding-top: 58px;
+  }
+
+  .title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px 18px;
+    margin: 8px 0 22px;
+  }
+
+  .f1-title {
+    font-size: clamp(2.25rem, 5vw, 3.8rem);
+  }
+
+  .unofficial {
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+    padding: 5px 10px;
+    text-transform: uppercase;
+  }
+
+  .lede {
+    max-width: 820px;
+    margin-bottom: 8px;
+  }
+
+  .division {
+    margin-top: 48px;
+  }
+
+  .division-title {
+    font-size: 1.7rem;
+    margin: 0 0 10px;
+  }
+
+  .refresh {
+    font-size: 0.88rem;
+    margin-bottom: 30px;
+  }
+
+  .table-wrap {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow-x: auto;
+  }
+
+  table {
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    min-width: 920px;
+    width: 100%;
+  }
+
+  th,
+  td {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 11px;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  thead th {
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  tbody tr:last-child th,
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  tbody tr:hover {
+    background: color-mix(in srgb, var(--surface) 62%, transparent);
+  }
+
+  .rank {
+    color: var(--muted);
+    text-align: center;
+    width: 58px;
+  }
+
+  .team {
+    min-width: 350px;
+    text-align: left;
+    white-space: normal;
+  }
+
+  tbody .team {
+    font-weight: 620;
+  }
+
+  .points {
+    color: var(--text);
+    font-weight: 760;
+  }
+
+  .sos {
+    min-width: 128px;
+  }
+
+  .sos-rank {
+    min-width: 90px;
+  }
+
+  .key {
+    font-size: 0.78rem;
+    margin: 12px 0 0;
+  }
+
+  .notice {
+    background: #fbf7ee;
+    border: 1px solid #eadaba;
+    border-radius: 8px;
+    margin-top: 34px;
+    max-width: 920px;
+    padding: 22px 24px;
+  }
+
+  .notice h3 {
+    font-size: 1.2rem;
+    margin: 0 0 8px;
+  }
+
+  .notice p,
+  .notice ul {
+    font-size: 0.9rem;
+  }
+
+  .notice p {
+    margin-bottom: 10px;
+  }
+
+  .notice ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  @media (max-width: 700px) {
+    .standings-section {
+      padding-top: 42px;
+    }
+
+    .title-row {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    th,
+    td {
+      padding: 10px 9px;
+    }
+
+    .team {
+      min-width: 280px;
+    }
+
+    .notice {
+      padding: 18px;
+    }
+  }
+</style>

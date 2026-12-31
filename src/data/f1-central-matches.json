@@ -1,0 +1,400 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=523870",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 Central",
+  "scheduleComplete": true,
+  "sourceCapturedAt": "2026-11-14T22:40:50.523Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:44:10.714Z",
+  "matches": [
+    {
+      "matchNumber": "27133",
+      "scheduledAt": "2026-09-12T08:00:00-07:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": 1,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "27132",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27134",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": 8,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "27131",
+      "scheduledAt": "2026-09-12T13:40:00-07:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": 1,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "27137",
+      "scheduledAt": "2026-09-19T09:25:00-07:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "27135",
+      "scheduledAt": "2026-09-19T15:05:00-07:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "27136",
+      "scheduledAt": "2026-09-19T15:05:00-07:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "SWAP BU10",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "27138",
+      "scheduledAt": "2026-09-19T19:00:00-07:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27140",
+      "scheduledAt": "2026-09-20T09:00:00-07:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27139",
+      "scheduledAt": "2026-09-20T09:25:00-07:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "27142",
+      "scheduledAt": "2026-09-20T11:50:00-07:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27141",
+      "scheduledAt": "2026-09-20T12:00:00-07:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27143",
+      "scheduledAt": "2026-09-26T08:00:00-07:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "27144",
+      "scheduledAt": "2026-09-26T08:00:00-07:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "27146",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": 8,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27145",
+      "scheduledAt": "2026-09-26T17:50:00-07:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27148",
+      "scheduledAt": "2026-10-03T09:00:00-07:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27147",
+      "scheduledAt": "2026-10-03T12:15:00-07:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27151",
+      "scheduledAt": "2026-10-10T12:15:00-07:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27153",
+      "scheduledAt": "2026-10-10T12:15:00-07:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": 3,
+      "awayScore": 11
+    },
+    {
+      "matchNumber": "27154",
+      "scheduledAt": "2026-10-10T13:55:00-07:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "SWAP BU10",
+      "homeScore": 9,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27152",
+      "scheduledAt": "2026-10-10T19:00:00-07:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "27155",
+      "scheduledAt": "2026-10-11T08:00:00-07:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27158",
+      "scheduledAt": "2026-10-11T08:00:00-07:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": 3,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "27157",
+      "scheduledAt": "2026-10-11T12:00:00-07:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27160",
+      "scheduledAt": "2026-10-17T09:00:00-07:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "SWAP BU10",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27159",
+      "scheduledAt": "2026-10-17T15:15:00-07:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "27149",
+      "scheduledAt": "2026-10-18T08:00:00-07:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "SWAP BU10",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27162",
+      "scheduledAt": "2026-10-24T09:00:00-07:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": 2,
+      "awayScore": 10
+    },
+    {
+      "matchNumber": "27161",
+      "scheduledAt": "2026-10-24T17:50:00-07:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": 6,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27150",
+      "scheduledAt": "2026-10-25T13:40:00-07:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 8,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "27166",
+      "scheduledAt": "2026-10-31T08:00:00-07:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": 6,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "27164",
+      "scheduledAt": "2026-10-31T10:50:00-07:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "SWAP BU10",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27165",
+      "scheduledAt": "2026-10-31T15:05:00-07:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "27156",
+      "scheduledAt": "2026-11-01T09:25:00-08:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "27170",
+      "scheduledAt": "2026-11-07T08:00:00-08:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "27169",
+      "scheduledAt": "2026-11-07T10:25:00-08:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "ALBION SC Santa Ana BU10 Academy",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27167",
+      "scheduledAt": "2026-11-07T10:50:00-08:00",
+      "homeTeam": "Boca Orange County BU10Pre-EA",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "27168",
+      "scheduledAt": "2026-11-07T19:00:00-08:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "SWAP BU10",
+      "homeScore": 9,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "27175",
+      "scheduledAt": "2026-11-08T08:00:00-08:00",
+      "homeTeam": "FC Scorpions (CA) BU10 Academy",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27174",
+      "scheduledAt": "2026-11-08T09:00:00-08:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "27176",
+      "scheduledAt": "2026-11-08T09:25:00-08:00",
+      "homeTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "awayTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "homeScore": 1,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "27173",
+      "scheduledAt": "2026-11-14T11:00:00-08:00",
+      "homeTeam": "SWAP BU10",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": 1,
+      "awayScore": 11
+    },
+    {
+      "matchNumber": "27172",
+      "scheduledAt": "2026-11-14T12:15:00-08:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "Legends FC (CA) SGV BU10 Black",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "27171",
+      "scheduledAt": "2026-11-14T13:30:00-08:00",
+      "homeTeam": "Los Angeles International FC BU10 Blue",
+      "awayTeam": "Boca Orange County BU10Pre-EA",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "27177",
+      "scheduledAt": "2026-11-15T09:30:00-08:00",
+      "homeTeam": "Legends FC (CA) SGV BU10 Black",
+      "awayTeam": "Anaheim Futbol Club BU10Rondo-IRV-Filipovic",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27178",
+      "scheduledAt": "2026-11-15T11:00:00-08:00",
+      "homeTeam": "ALBION SC Santa Ana BU10 Academy",
+      "awayTeam": "Los Angeles International FC BU10 Blue",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "27163",
+      "scheduledAt": "2026-11-15T13:50:00-08:00",
+      "homeTeam": "Progressive Soccer Ozzy BU10 Yellow",
+      "awayTeam": "FC Scorpions (CA) BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ],
+  "sourceFile": "111426_F1Central_GotSport.html",
+  "sourceTimeBasis": "file-modified"
+}

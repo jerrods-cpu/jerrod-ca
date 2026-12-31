@@ -1,0 +1,649 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=523867",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 South",
+  "scheduleComplete": true,
+  "sourceCapturedAt": "2026-11-14T22:40:50.525Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:44:11.219Z",
+  "matches": [
+    {
+      "matchNumber": "4141",
+      "scheduledAt": "2026-09-12T10:50:00-07:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4145",
+      "scheduledAt": "2026-09-12T10:50:00-07:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4143",
+      "scheduledAt": "2026-09-12T12:15:00-07:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4140",
+      "scheduledAt": "2026-09-12T13:40:00-07:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": 10,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4144",
+      "scheduledAt": "2026-09-12T16:20:00-07:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": 5,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4142",
+      "scheduledAt": "2026-09-12T16:30:00-07:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4146",
+      "scheduledAt": "2026-09-19T09:25:00-07:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": 9,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4150",
+      "scheduledAt": "2026-09-19T10:25:00-07:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4147",
+      "scheduledAt": "2026-09-19T10:50:00-07:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4151",
+      "scheduledAt": "2026-09-19T14:55:00-07:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4148",
+      "scheduledAt": "2026-09-19T15:05:00-07:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4149",
+      "scheduledAt": "2026-09-19T16:15:00-07:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": 6,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4153",
+      "scheduledAt": "2026-09-20T09:55:00-07:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4152",
+      "scheduledAt": "2026-09-20T10:00:00-07:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": 2,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4154",
+      "scheduledAt": "2026-09-20T10:50:00-07:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": 5,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4156",
+      "scheduledAt": "2026-09-20T10:50:00-07:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": 3,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4155",
+      "scheduledAt": "2026-09-20T13:45:00-07:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4157",
+      "scheduledAt": "2026-09-20T17:30:00-07:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4161",
+      "scheduledAt": "2026-09-26T08:00:00-07:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4162",
+      "scheduledAt": "2026-09-26T08:00:00-07:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4158",
+      "scheduledAt": "2026-09-26T10:50:00-07:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4160",
+      "scheduledAt": "2026-09-26T10:55:00-07:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": 2,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4163",
+      "scheduledAt": "2026-09-26T14:25:00-07:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4159",
+      "scheduledAt": "2026-09-26T14:40:00-07:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4165",
+      "scheduledAt": "2026-10-03T16:30:00-07:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4170",
+      "scheduledAt": "2026-10-10T10:50:00-07:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4172",
+      "scheduledAt": "2026-10-10T10:50:00-07:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4175",
+      "scheduledAt": "2026-10-10T13:40:00-07:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": 3,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4171",
+      "scheduledAt": "2026-10-10T15:25:00-07:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": 9,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4173",
+      "scheduledAt": "2026-10-10T16:20:00-07:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4174",
+      "scheduledAt": "2026-10-10T16:30:00-07:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": 6,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4179",
+      "scheduledAt": "2026-10-11T09:25:00-07:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4178",
+      "scheduledAt": "2026-10-11T12:45:00-07:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": 3,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4177",
+      "scheduledAt": "2026-10-11T13:40:00-07:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4187",
+      "scheduledAt": "2026-10-17T10:25:00-07:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4182",
+      "scheduledAt": "2026-10-17T10:50:00-07:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4184",
+      "scheduledAt": "2026-10-17T10:50:00-07:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4183",
+      "scheduledAt": "2026-10-17T11:20:00-07:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": 2,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4186",
+      "scheduledAt": "2026-10-17T12:15:00-07:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4185",
+      "scheduledAt": "2026-10-17T14:00:00-07:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": 2,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4189",
+      "scheduledAt": "2026-10-24T09:25:00-07:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 7,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4188",
+      "scheduledAt": "2026-10-24T10:50:00-07:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4191",
+      "scheduledAt": "2026-10-24T10:50:00-07:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4192",
+      "scheduledAt": "2026-10-24T13:40:00-07:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4190",
+      "scheduledAt": "2026-10-24T15:20:00-07:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4164",
+      "scheduledAt": "2026-10-25T10:50:00-07:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": 2,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4169",
+      "scheduledAt": "2026-10-25T11:25:00-07:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4166",
+      "scheduledAt": "2026-10-31T09:00:00-07:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4168",
+      "scheduledAt": "2026-10-31T12:15:00-07:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 7,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4167",
+      "scheduledAt": "2026-10-31T13:40:00-07:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": 6,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4198",
+      "scheduledAt": "2026-11-01T08:30:00-08:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4197",
+      "scheduledAt": "2026-11-01T11:20:00-08:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4194",
+      "scheduledAt": "2026-11-01T12:15:00-08:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4196",
+      "scheduledAt": "2026-11-01T12:25:00-08:00",
+      "homeTeam": "Pateadores Soccer Club SOC BU10",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": 4,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4195",
+      "scheduledAt": "2026-11-01T14:50:00-08:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4201",
+      "scheduledAt": "2026-11-07T09:25:00-08:00",
+      "homeTeam": "Inter Academy Rockers BU10 Black",
+      "awayTeam": "Pateadores Soccer Club IRV BU10",
+      "homeScore": 6,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4204",
+      "scheduledAt": "2026-11-07T11:50:00-08:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4202",
+      "scheduledAt": "2026-11-07T13:55:00-08:00",
+      "homeTeam": "Pateadores Soccer Club NB BU10",
+      "awayTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "homeScore": 4,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4205",
+      "scheduledAt": "2026-11-07T14:00:00-08:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "homeScore": 9,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4200",
+      "scheduledAt": "2026-11-07T14:40:00-08:00",
+      "homeTeam": "Laguna United FC BU10-Blue",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4203",
+      "scheduledAt": "2026-11-07T15:40:00-08:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4215",
+      "scheduledAt": "2026-11-08T08:00:00-08:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4213",
+      "scheduledAt": "2026-11-08T09:25:00-08:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4217",
+      "scheduledAt": "2026-11-08T09:25:00-08:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4212",
+      "scheduledAt": "2026-11-08T10:50:00-08:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": 9,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4216",
+      "scheduledAt": "2026-11-08T14:25:00-08:00",
+      "homeTeam": "West Coast F.C. BU10 Navy",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": 7,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4214",
+      "scheduledAt": "2026-11-08T17:30:00-08:00",
+      "homeTeam": "Pateadores Soccer Club IRV BU10",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4211",
+      "scheduledAt": "2026-11-14T09:25:00-08:00",
+      "homeTeam": "Strikers FC Irvine Bu10-Lopez*",
+      "awayTeam": "West Coast F.C. BU10 Navy",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4209",
+      "scheduledAt": "2026-11-14T10:00:00-08:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "Pateadores Soccer Club SOC BU10",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4206",
+      "scheduledAt": "2026-11-14T10:50:00-08:00",
+      "homeTeam": "California Football Academy CFA OC BU10 Needham White",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4207",
+      "scheduledAt": "2026-11-14T10:50:00-08:00",
+      "homeTeam": "California Football Academy CFA OC SC BU10 Goicochea",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4208",
+      "scheduledAt": "2026-11-14T10:55:00-08:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "Pateadores Soccer Club NB BU10",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4210",
+      "scheduledAt": "2026-11-14T16:30:00-08:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "Slammers FC BU10 ES I",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4180",
+      "scheduledAt": "2026-11-15T11:25:00-08:00",
+      "homeTeam": "Zeta Academy BU10 CM-KEELER",
+      "awayTeam": "Laguna United FC BU10-Blue",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4181",
+      "scheduledAt": "2026-11-15T13:15:00-08:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "Inter Academy Rockers BU10 Black",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4176",
+      "scheduledAt": "2026-11-15T15:35:00-08:00",
+      "homeTeam": "Slammers FC BU10 ES I",
+      "awayTeam": "California Football Academy CFA OC BU10 Needham White",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4199",
+      "scheduledAt": "2026-11-21T08:00:00-08:00",
+      "homeTeam": "SoCal Reds FC BU10-PREMIER II MO",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4193",
+      "scheduledAt": "2026-11-22T10:50:00-08:00",
+      "homeTeam": "San Clemente Surf Soccer BU10 Merritt",
+      "awayTeam": "Zeta Academy BU10 CM-KEELER",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ],
+  "sourceFile": "111426_F1South_GotSport.html",
+  "sourceTimeBasis": "file-modified"
+}

@@ -1,0 +1,302 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=523863",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 North II",
+  "scheduleComplete": true,
+  "sourceCapturedAt": "2026-11-14T22:40:50.524Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:44:11.068Z",
+  "matches": [
+    {
+      "matchNumber": "4021",
+      "scheduledAt": "2026-09-12T10:00:00-07:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4022",
+      "scheduledAt": "2026-09-12T10:50:00-07:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4020",
+      "scheduledAt": "2026-09-12T14:25:00-07:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": 4,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4025",
+      "scheduledAt": "2026-09-19T11:25:00-07:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4023",
+      "scheduledAt": "2026-09-19T15:15:00-07:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": 10,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4024",
+      "scheduledAt": "2026-09-19T17:20:00-07:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4026",
+      "scheduledAt": "2026-09-20T09:00:00-07:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 4,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4027",
+      "scheduledAt": "2026-09-20T09:00:00-07:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": 1,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4028",
+      "scheduledAt": "2026-09-20T12:15:00-07:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": 7,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4030",
+      "scheduledAt": "2026-09-26T09:00:00-07:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4029",
+      "scheduledAt": "2026-09-26T13:40:00-07:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4031",
+      "scheduledAt": "2026-09-26T15:00:00-07:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4034",
+      "scheduledAt": "2026-10-03T09:25:00-07:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4033",
+      "scheduledAt": "2026-10-03T12:30:00-07:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4035",
+      "scheduledAt": "2026-10-10T10:50:00-07:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4037",
+      "scheduledAt": "2026-10-10T10:50:00-07:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4036",
+      "scheduledAt": "2026-10-10T11:50:00-07:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": 1,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4038",
+      "scheduledAt": "2026-10-11T09:00:00-07:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 4,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4040",
+      "scheduledAt": "2026-10-11T10:00:00-07:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4039",
+      "scheduledAt": "2026-10-11T13:50:00-07:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4043",
+      "scheduledAt": "2026-10-17T08:35:00-07:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4041",
+      "scheduledAt": "2026-10-17T14:25:00-07:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4042",
+      "scheduledAt": "2026-10-17T16:30:00-07:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4045",
+      "scheduledAt": "2026-10-24T10:00:00-07:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": 4,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4044",
+      "scheduledAt": "2026-10-24T12:25:00-07:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4046",
+      "scheduledAt": "2026-10-24T14:30:00-07:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": 11,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4032",
+      "scheduledAt": "2026-10-25T13:50:00-07:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4047",
+      "scheduledAt": "2026-11-01T10:00:00-08:00",
+      "homeTeam": "Bakersfield Alliance BU10",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "matchNumber": "4048",
+      "scheduledAt": "2026-11-01T12:15:00-08:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4049",
+      "scheduledAt": "2026-11-01T14:40:00-08:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "South Valley Surf SC BU10",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4050",
+      "scheduledAt": "2026-11-07T10:00:00-08:00",
+      "homeTeam": "Legends FC Santa Clarita SCV BU10",
+      "awayTeam": "Eagle Soccer Club KC BU10",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4051",
+      "scheduledAt": "2026-11-07T10:50:00-08:00",
+      "homeTeam": "City SC Antelope Valley BU10",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4052",
+      "scheduledAt": "2026-11-07T11:25:00-08:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "LASC-SCV BU10 Black",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4055",
+      "scheduledAt": "2026-11-14T11:50:00-08:00",
+      "homeTeam": "South Valley Surf SC BU10",
+      "awayTeam": "City SC Antelope Valley BU10",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4053",
+      "scheduledAt": "2026-11-14T13:15:00-08:00",
+      "homeTeam": "Eagle Soccer Club KC BU10",
+      "awayTeam": "Bakersfield Alliance BU10",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4054",
+      "scheduledAt": "2026-11-14T15:00:00-08:00",
+      "homeTeam": "LASC-SCV BU10 Black",
+      "awayTeam": "Legends FC Santa Clarita SCV BU10",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ],
+  "sourceFile": "111426_F1North2_GotSport.html",
+  "sourceTimeBasis": "file-modified"
+}

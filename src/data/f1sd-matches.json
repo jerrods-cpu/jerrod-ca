@@ -1,0 +1,694 @@
+{
+  "sourceUrl": "https://system.gotsport.com/org_event/events/48745/schedules?date=All&group=526946",
+  "event": "SOCAL Fall League 2026 - 2027",
+  "ageGender": "Male U10",
+  "division": "BU10 - F1 SD",
+  "sourceCapturedAt": "2026-11-14T22:26:06.713Z",
+  "sourceMethod": "saved-html",
+  "importedAt": "2026-11-14T22:28:57.377Z",
+  "matches": [
+    {
+      "matchNumber": "4342",
+      "scheduledAt": "2026-09-12T09:00:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": 10,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4339",
+      "scheduledAt": "2026-09-12T09:25:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4343",
+      "scheduledAt": "2026-09-12T09:25:00-07:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4344",
+      "scheduledAt": "2026-09-12T09:25:00-07:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 4,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4345",
+      "scheduledAt": "2026-09-12T14:40:00-07:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4341",
+      "scheduledAt": "2026-09-12T15:05:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": 6,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4340",
+      "scheduledAt": "2026-09-12T16:55:00-07:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4348",
+      "scheduledAt": "2026-09-19T08:00:00-07:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4349",
+      "scheduledAt": "2026-09-19T09:00:00-07:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4347",
+      "scheduledAt": "2026-09-19T09:25:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": 2,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4346",
+      "scheduledAt": "2026-09-19T11:50:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4352",
+      "scheduledAt": "2026-09-19T13:00:00-07:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4350",
+      "scheduledAt": "2026-09-19T13:40:00-07:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4351",
+      "scheduledAt": "2026-09-19T15:35:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "Rebels Soccer Club BU10 Academy",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4353",
+      "scheduledAt": "2026-09-20T09:00:00-07:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": 5,
+      "awayScore": 10
+    },
+    {
+      "matchNumber": "4357",
+      "scheduledAt": "2026-09-20T09:55:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4355",
+      "scheduledAt": "2026-09-20T10:50:00-07:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": 4,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4358",
+      "scheduledAt": "2026-09-20T12:00:00-07:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4356",
+      "scheduledAt": "2026-09-20T13:15:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "Rebels Soccer Club BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4359",
+      "scheduledAt": "2026-09-20T13:15:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": 7,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4354",
+      "scheduledAt": "2026-09-20T16:05:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": 6,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4363",
+      "scheduledAt": "2026-09-26T08:00:00-07:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": 3,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4360",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 8,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4364",
+      "scheduledAt": "2026-09-26T09:25:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": 4,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4362",
+      "scheduledAt": "2026-09-26T11:20:00-07:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 2,
+      "awayScore": 8
+    },
+    {
+      "matchNumber": "4365",
+      "scheduledAt": "2026-09-26T11:20:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": 4,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4366",
+      "scheduledAt": "2026-09-26T11:20:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": 3,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4361",
+      "scheduledAt": "2026-09-26T13:40:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 5,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4371",
+      "scheduledAt": "2026-10-03T15:35:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "cancelled"
+    },
+    {
+      "matchNumber": "4379",
+      "scheduledAt": "2026-10-10T09:55:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4380",
+      "scheduledAt": "2026-10-10T11:50:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4375",
+      "scheduledAt": "2026-10-10T12:15:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": 6,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4378",
+      "scheduledAt": "2026-10-10T13:15:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": 5,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4374",
+      "scheduledAt": "2026-10-10T13:40:00-07:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": 7,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4377",
+      "scheduledAt": "2026-10-10T16:05:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4384",
+      "scheduledAt": "2026-10-11T09:25:00-07:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4382",
+      "scheduledAt": "2026-10-11T12:45:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4385",
+      "scheduledAt": "2026-10-11T12:45:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": 0,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4391",
+      "scheduledAt": "2026-10-17T09:00:00-07:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "homeScore": 9,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4390",
+      "scheduledAt": "2026-10-17T09:25:00-07:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "Rebels Soccer Club BU10 Academy",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4392",
+      "scheduledAt": "2026-10-17T11:50:00-07:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": 2,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4388",
+      "scheduledAt": "2026-10-17T13:15:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4389",
+      "scheduledAt": "2026-10-17T14:40:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 3,
+      "awayScore": 7
+    },
+    {
+      "matchNumber": "4394",
+      "scheduledAt": "2026-10-17T14:40:00-07:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4393",
+      "scheduledAt": "2026-10-17T16:05:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 6,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4395",
+      "scheduledAt": "2026-10-24T08:30:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": 5,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4398",
+      "scheduledAt": "2026-10-24T09:55:00-07:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4401",
+      "scheduledAt": "2026-10-24T09:55:00-07:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": 8,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4399",
+      "scheduledAt": "2026-10-24T10:25:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4396",
+      "scheduledAt": "2026-10-24T12:15:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4397",
+      "scheduledAt": "2026-10-24T16:05:00-07:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 4,
+      "awayScore": 3
+    },
+    {
+      "matchNumber": "4400",
+      "scheduledAt": "2026-10-24T16:05:00-07:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": 5,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4368",
+      "scheduledAt": "2026-10-25T09:00:00-07:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 7,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4387",
+      "scheduledAt": "2026-10-25T13:50:00-07:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": 2,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4370",
+      "scheduledAt": "2026-10-25T15:05:00-07:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4376",
+      "scheduledAt": "2026-10-31T09:25:00-07:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": 4,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4372",
+      "scheduledAt": "2026-10-31T15:05:00-07:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4406",
+      "scheduledAt": "2026-11-01T08:00:00-08:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4404",
+      "scheduledAt": "2026-11-01T08:30:00-08:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4407",
+      "scheduledAt": "2026-11-01T09:00:00-08:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "homeScore": 2,
+      "awayScore": 5
+    },
+    {
+      "matchNumber": "4408",
+      "scheduledAt": "2026-11-01T09:25:00-08:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4402",
+      "scheduledAt": "2026-11-01T11:00:00-08:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceDateUnconfirmed": "2026-11-22",
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4403",
+      "scheduledAt": "2026-11-01T12:15:00-08:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4405",
+      "scheduledAt": "2026-11-01T14:40:00-08:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": 0,
+      "awayScore": 6
+    },
+    {
+      "matchNumber": "4412",
+      "scheduledAt": "2026-11-07T08:00:00-08:00",
+      "homeTeam": "Express Soccer BU10 Premier Couchman",
+      "awayTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "matchNumber": "4413",
+      "scheduledAt": "2026-11-07T08:00:00-08:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4409",
+      "scheduledAt": "2026-11-07T09:00:00-08:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "Rebels Soccer Club BU10 Academy",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4411",
+      "scheduledAt": "2026-11-07T11:50:00-08:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4410",
+      "scheduledAt": "2026-11-07T14:40:00-08:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "matchNumber": "4414",
+      "scheduledAt": "2026-11-07T15:05:00-08:00",
+      "homeTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": 2,
+      "awayScore": 9
+    },
+    {
+      "matchNumber": "4422",
+      "scheduledAt": "2026-11-08T13:40:00-08:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "San Diego Rush Soccer Club BU10 Academy Ortiz",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4421",
+      "scheduledAt": "2026-11-08T14:40:00-08:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy",
+      "awayTeam": "Albion SC San Diego BU10 Academy I",
+      "homeScore": 7,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4420",
+      "scheduledAt": "2026-11-14T09:25:00-08:00",
+      "homeTeam": "City SC Carlsbad BU10 Pre MLS NEXT II - Conteville",
+      "awayTeam": "South Bay FC BU10-Arroyo-Premier",
+      "homeScore": 4,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4415",
+      "scheduledAt": "2026-11-14T10:25:00-08:00",
+      "homeTeam": "Coronado FC BU10 White - Polley",
+      "awayTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "homeScore": 5,
+      "awayScore": 4
+    },
+    {
+      "matchNumber": "4418",
+      "scheduledAt": "2026-11-14T11:50:00-08:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "awayTeam": "Rebels Soccer Club BU09 Elite",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4419",
+      "scheduledAt": "2026-11-14T13:40:00-08:00",
+      "homeTeam": "Rebels Soccer Club BU10 Academy",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4416",
+      "scheduledAt": "2026-11-14T14:40:00-08:00",
+      "homeTeam": "San Diego Surf Soccer Club Del Mar BU10 - Bergum",
+      "awayTeam": "Express Soccer BU10 Premier Couchman",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "postponed"
+    },
+    {
+      "matchNumber": "4417",
+      "scheduledAt": "2026-11-14T14:40:00-08:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4383",
+      "scheduledAt": "2026-11-15T12:15:00-08:00",
+      "homeTeam": "SDSC Surf Escondido BU10 BLUE-ESC",
+      "awayTeam": "Rebels Soccer Club BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4386",
+      "scheduledAt": "2026-11-15T12:45:00-08:00",
+      "homeTeam": "South Bay FC BU10-Arroyo-Premier",
+      "awayTeam": "Vista Storm Soccer Club BU10 Elite",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4373",
+      "scheduledAt": "2026-11-15T13:15:00-08:00",
+      "homeTeam": "Albion SC San Diego BU10 Academy I",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4367",
+      "scheduledAt": "2026-11-21T09:25:00-08:00",
+      "homeTeam": "Vista Storm Soccer Club BU10 Elite",
+      "awayTeam": "Albion SC San Diego BU10 Academy",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4369",
+      "scheduledAt": "2026-11-21T09:55:00-08:00",
+      "homeTeam": "City SC Carlsbad BU10 Premier - Menezes",
+      "awayTeam": "San Diego Surf Soccer Club Del Mar BU9 - Valdivia",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "matchNumber": "4381",
+      "scheduledAt": "2026-11-21T10:50:00-08:00",
+      "homeTeam": "Rebels Soccer Club BU09 Elite",
+      "awayTeam": "Coronado FC BU10 White - Polley",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ]
+}
