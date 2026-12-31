@@ -23,6 +23,7 @@ const publications = [
     ],
     journal: "Molecular Diagnosis & Therapy",
     citation: "30, 783–794",
+    pdf: "/s40291-026-00862-5.pdf",
     doi: "10.1007/s40291-026-00862-5",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/42393480/",
   },
@@ -40,6 +41,7 @@ const publications = [
     ],
     journal: "Scientific Reports",
     citation: "15, 23947",
+    pdf: "/s41598-025-08814-5.pdf",
     doi: "10.1038/s41598-025-08814-5",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/40615528/",
   },
@@ -56,6 +58,7 @@ const publications = [
     ],
     journal: "Diagnostics",
     citation: "14(3), 243",
+    pdf: "/diagnostics-14-00243.pdf",
     doi: "10.3390/diagnostics14030243",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/38337759/",
   },
@@ -78,6 +81,7 @@ const publications = [
     ],
     journal: "Molecular Oncology",
     citation: "17(11), 2221–2234",
+    pdf: "/leatham2023.pdf",
     doi: "10.1002/1878-0261.13523",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/37714814/",
   },
@@ -97,6 +101,7 @@ const publications = [
     ],
     journal: "Analytical Chemistry",
     citation: "93(51), 17020–17029",
+    pdf: "/ac1c03527_2021.pdf",
     doi: "10.1021/acs.analchem.1c03527",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/34905685/",
   },
@@ -115,6 +120,7 @@ const publications = [
     ],
     journal: "Nucleic Acids Research",
     citation: "44(5), e43",
+    pdf: "/gkv1177.pdf",
     doi: "10.1093/nar/gkv1177",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/26553805/",
   },
@@ -124,6 +130,7 @@ const publications = [
     authors: ["Schwartz JJ", "Roach DR", "Thomas JH", "Shendure J"],
     journal: "Nature Communications",
     citation: "5, 4370",
+    pdf: "/ncomms5370.pdf",
     doi: "10.1038/ncomms5370",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/25001002/",
   },
@@ -134,6 +141,7 @@ const publications = [
     authors: ["Schwartz JJ", "Lee C", "Hiatt JB", "Adey A", "Shendure J"],
     journal: "Proceedings of the National Academy of Sciences",
     citation: "109(46), 18749–18754",
+    pdf: "/pnas_1202680109.pdf",
     doi: "10.1073/pnas.1202680109",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/23112150/",
     highlight: {
@@ -148,6 +156,7 @@ const publications = [
     authors: ["Schwartz JJ", "Lee C", "Shendure J"],
     journal: "Nature Methods",
     citation: "9, 913–915",
+    pdf: "/nmeth.2137.pdf",
     doi: "10.1038/nmeth.2137",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/22886093/",
   },
@@ -175,6 +184,7 @@ const publications = [
     ],
     journal: "Nature Genetics",
     citation: "43, 585–589",
+    pdf: "/ng.835.pdf",
     doi: "10.1038/ng.835",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/21572417/",
   },
@@ -185,6 +195,7 @@ const publications = [
     authors: ["Schwartz JJ", "Stavrakis S", "Quake SR"],
     journal: "Nature Nanotechnology",
     citation: "5, 127–132",
+    pdf: "/nnano.2009.452.pdf",
     doi: "10.1038/nnano.2009.452",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/20023643/",
     highlight: {
@@ -199,6 +210,7 @@ const publications = [
     authors: ["Schwartz JJ", "Quake SR"],
     journal: "Proceedings of the National Academy of Sciences",
     citation: "106(48), 20294–20299",
+    pdf: "/20294.full.pdf",
     doi: "10.1073/pnas.0907404106",
     pubmed: "https://pubmed.ncbi.nlm.nih.gov/19906998/",
     highlight: {
@@ -213,6 +225,7 @@ const publications = [
     authors: ["Schwartz JJ", "Quake SR"],
     journal: "Applied Physics Letters",
     citation: "91, 083902",
+    pdf: "/schwartz_apl07.pdf",
     doi: "10.1063/1.2772762",
   },
 ];
@@ -257,6 +270,11 @@ const isJerrod = (author: string) => author.includes("Schwartz");
                 </p>
 
                 <div class="publication-links">
+                  {publication.pdf && (
+                    <a href={publication.pdf} target="_blank" rel="noreferrer">
+                      PDF
+                    </a>
+                  )}
                   <a
                     href={`https://doi.org/${publication.doi}`}
                     target="_blank"
