@@ -15,7 +15,7 @@ pnpm-debug.log*
 
 # environment variables
 .env
-.env.production
+.env.*
 
 # macOS-specific files
 .DS_Store
@@ -28,3 +28,23 @@ pnpm-debug.log*
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+# local browser captures/profiles (may contain session data or credentials)
+*_GotSport.html
+*_GotSport_files/
+*.har
+geckodriver.log
+f1sd-browser-profile*/
+f1sd-cookies*.json
+cookies.txt
+cookies.json
+*.sqlite
+*.part
+*.crdownload
+*.json.tmp
+
+# Local source exports and separately maintained publication copies
+/*.pdf
+/public/*.pdf
+/.publication-*/
+/scripts/favicons/generated/

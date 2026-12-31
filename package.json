@@ -7,10 +7,14 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/prepare-publications.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "deploy": "astro build && wrangler deploy"
+    "refresh:f1sd": "node scripts/refresh-f1sd.mjs",
+    "import:f1sd": "node scripts/import-f1sd-html.mjs",
+    "verify:f1sd": "node scripts/verify-f1sd.mjs && node scripts/verify-f1-divisions.mjs",
+    "verify": "npm run verify:f1sd && node scripts/verify-f1-page.mjs && node scripts/verify-statecup.mjs && node scripts/howbig/verify-local.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
@@ -21,6 +25,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.20.2",
+    "cheerio": "^1.2.0",
     "wrangler": "^4.131.1"
   }
 }
